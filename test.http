@@ -1,0 +1,28 @@
+### Get all students
+GET http://localhost:8080/students
+
+### Add student
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "Harsh",
+  "percentage": 68,
+  "branch": "EXTC"
+}
+### Update student
+PUT http://localhost:8080/students/update/1
+Content-Type: application/json
+
+{
+
+  "name": "Raj",
+  "percentage": 76,
+  "branch": "AI"
+}
+
+###delete student
+DELETE http://localhost:8080/students/delete/3
+content-type:application/json
+
+
